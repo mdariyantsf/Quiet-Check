@@ -25,6 +25,7 @@ export interface CheckIn {
   id: string;
   personId: string;
   sentAt: string;
+  dueAt?: string;
   responseText?: string;
   respondedAt?: string;
   riskScore: number;
