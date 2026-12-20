@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Quiet Check",
   description:
-    "For the people who don't call for help. Winter emergency check-ins for vulnerable neighbors.",
+    "A browser-based prototype for recording winter check-ins and reviewing follow-up priorities.",
 };
 
 export default function RootLayout({
